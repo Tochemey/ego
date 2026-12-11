@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/IBM/sarama v1.62.0
 	github.com/tochemey/ego/v5 v5.0.0
-	github.com/tochemey/goakt/v4 v4.6.7
+	github.com/tochemey/goakt/v4 v4.6.8
 	go.uber.org/atomic v1.12.0
 	google.golang.org/protobuf v1.36.12
 )
@@ -72,9 +72,9 @@ require (
 	go.opentelemetry.io/otel/trace v1.48.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.28.0 // indirect
-	golang.org/x/arch v0.33.0 // indirect
-	golang.org/x/crypto v0.60.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/arch v0.34.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
