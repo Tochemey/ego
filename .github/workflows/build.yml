@@ -38,12 +38,12 @@ jobs:
       - name: Run Linter
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.14.0
+          version: v2.16.0
           args: --timeout 10m --config .golangci.yml
       - name: Install golangci-lint for the nested modules
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.14.0
+          version: v2.16.0
           install-only: true
       - name: Lint the nested modules
         shell: bash
